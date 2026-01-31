@@ -1,0 +1,13 @@
+h1{
+    border: 3px dotted black;
+    outline: 3px solid green;
+    outline-offset: 4px;
+    text-align: justify;
+}
+p{
+    text-align: justify;
+text-align-last: center;
+border: 2px solid blue;
+outline: 3px solid black;
+outline-offset: 5px;
+}
